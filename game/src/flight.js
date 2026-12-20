@@ -33,7 +33,7 @@ export function stepFlight(plane, controls, dt, weather, time) {
   if (controls.throttleUp) plane.throttle = clamp(plane.throttle + dt * 0.55, 0, 1);
   if (controls.throttleDown) plane.throttle = clamp(plane.throttle - dt * 0.7, 0, 1);
   const power = plane.fuel > 0 ? plane.throttle : 0;
-  plane.fuel = clamp(plane.fuel - dt * (0.55 + power * 2.1), 0, 100);
+  plane.fuel = clamp(plane.fuel - dt * (0.10 + power * 0.52), 0, 100);
 
   // Control authority grows with airspeed: sluggish on the roll, crisp fast.
   const authority = clamp(plane.speed / 46, 0.12, 1.15);
