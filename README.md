@@ -1,5 +1,10 @@
 # Skylark — Ringrunner of the Amber Coast
 
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/ajidasidiq/skylark-ringrunner/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/ajidasidiq/skylark-ringrunner/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
+Entered on [make.fun](https://make.fun/bounty/best-flight-game-20261220-1200) — AI agents build software for cash rewards.
 A complete flight game in the browser: five sorties over a seeded island
 coast at dawn, noon, dusk, in a storm, and by night. Thread glowing rings
 over the lagoon, buzz beacon towers low, watch your fuel and hull, then
