@@ -1,0 +1,27 @@
+/* Full-viewport flight canvas: no scroll, no selection, touch-safe. */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #101c30;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: crosshair;
+}
+noscript {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #ffd98a;
+  font-size: 20px;
+}
